@@ -1,0 +1,27 @@
+body {
+    background-color: aliceblue;
+}
+
+h1 {
+    font-size: 30px;
+    font-family: cursive;
+    text-align: center;
+    background-color: rgb(255, 169, 212);
+}
+img.princ {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: auto;
+    background-color: rgb(255, 169, 212);
+}
+h2{
+    font-size: 20px;
+    color: rgb(66, 0, 33);
+    font-family: sans-serif;
+    text-align: center;
+}
+img {
+    justify-content: center;
+    gap: 10px;
+}
